@@ -1,0 +1,6 @@
+a=float(input("Enter the first number:"))
+b=float(input("Enter the second number:"))
+print("So the sum is",a+b)
+print("So the substraction is",a+b)
+print("So the product is",a*b)
+print("So the quotient is",a/b)
